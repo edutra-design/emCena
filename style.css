@@ -161,13 +161,31 @@ header {
     font-size: 1rem;
     margin-top: var(--esp-xs);
 }
+
 .cards-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: var(--esp-md);
     max-width: var(--largura-max);
     margin-inline: auto;
     padding: var(--esp-lg) var(--esp-md);
+}
+
+.cards-grid:not(#catalogo) {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--esp-md);
+}
+
+.title {
+    font-size: clamp(1.6rem, 3vw, 2.25rem);
+    line-height: 1.2;
+    font-weight: 800;
+    color: var(--cor-vinho);
+    margin-bottom: var(--esp-md);
+}
+
+.grade-filmes {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--esp-md);
 }
 
 .card {
@@ -243,8 +261,52 @@ header {
     padding-top: var(--esp-xs);
 }
 
+footer {
+    background-color: var(--cor-petroleo);
+    color: var(--cor-creme);
+    border-top: 2px solid var(--cor-verde-agua);
+    margin-top: var(--esp-lg);
+}
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: var(--esp-sm);
+    max-width: var(--largura-max);
+    margin-inline: auto;
+    padding: var(--esp-md);
+}
+
+.footer-content p {
+    color: var(--cor-rosa-claro);
+    font-size: 0.95rem;
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--esp-md);
+    list-style: none;
+}
+
+.footer-links a {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--cor-creme);
+    padding: 0.2rem 0.4rem;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: var(--cor-rosa-claro);
+}
+
 @media (max-width: 900px) {
-    .cards-grid {
+    .cards-grid:not(#catalogo),
+    .grade-filmes {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
@@ -260,13 +322,22 @@ header {
         gap: var(--esp-sm);
     }
 
-    .cards-grid {
+    .cards-grid:not(#catalogo),
+    .grade-filmes {
         grid-template-columns: 1fr;
+    }
+
+    .cards-grid {
         padding-block: var(--esp-md);
     }
 
     .hero {
         padding-block: var(--esp-md);
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
     }
 }
 
