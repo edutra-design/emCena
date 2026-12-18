@@ -341,3 +341,41 @@ footer {
     }
 }
 
+.nav-links {
+    list-style: none;   /* tira as bolinhas */
+    display: flex;      /* deixa na horizontal */
+    gap: 20px;
+}
+
+.dropdown {
+    position: relative; /* o submenu se posiciona em relação a ele */
+}
+
+.submenu {
+    display: none;      /* escondido por padrão */
+    position: absolute;
+    top: 100%;
+    left: 0;
+    list-style: none;
+    padding: 10px 0;
+    margin: 0;
+    background-color: #222;
+    min-width: 160px;
+    border-radius: 6px;
+    z-index: 10;
+}
+
+.submenu li a {
+    display: block;
+    padding: 8px 16px;
+    color: white;
+    text-decoration: none;
+}
+
+.submenu li a:hover {
+    background-color: #444;
+}
+
+.dropdown:hover .submenu {
+    display: block;    /* aparece ao passar o mouse */
+}
