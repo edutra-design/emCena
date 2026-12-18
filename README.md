@@ -74,4 +74,4 @@ Componentes reaproveitados / gerados: apenas trechos de texto e sugestões de or
 
 Link da apresentação em vídeo:
 
-[Inserir o link da apresentação em vídeo aqui]
+https://youtu.be/aTpsLNA-6cY
