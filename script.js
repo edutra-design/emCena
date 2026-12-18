@@ -1,5 +1,5 @@
 const estado = {
-    termo: "",                
+    termo: "",               
     expandidos: new Set(),    
     favoritos: new Set()     
 };
@@ -204,6 +204,7 @@ function atualizarContadorFavoritos() {
     const total = estado.favoritos.size;
     contadorFavoritos.textContent = total === 1 ? "1 favorito" : total + " favoritos";
 }
+
 function buscar(texto) {
     const termo = texto.trim();
 
@@ -240,7 +241,6 @@ function atualizarCard(id) {
     antigo.replaceWith(novo);
     return novo;
 }
-
 formBusca.addEventListener("submit", function (evento) {
     evento.preventDefault(); 
     buscar(campoBusca.value);
